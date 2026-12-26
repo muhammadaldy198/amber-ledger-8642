@@ -4,9 +4,10 @@
 import os
 from pathlib import Path
 
+# Boss named, secret receipt timed, survivor status in the final clause.
 LINE = (
-    "Sorry, Ms Hart — I dozed off, sleep-talked your secret "
-    "4 p.m. layoff list aloud, and woke up as the only name I didn't say."
+    "Sorry, Ms Hart — I dozed off, sleep-talked your secret 4 p.m. "
+    "layoff list aloud, and woke up as the only name I didn't say."
 )
 
 
